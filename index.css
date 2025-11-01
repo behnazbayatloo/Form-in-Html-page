@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("vazirmatn-master/vazirmatn-master/fonts/webfonts/Vazirmatn[wght].woff2")
+      format("woff2 supports variations"),
+    url("vazirmatn-master/vazirmatn-master/fonts/webfonts/Vazirmatn[wght].woff2")
+      format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: "Vazirmatn", sans-serif;
+  position: relative;
+}
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+.header {
+  /*   display: inline-block; */
+  background-color: rgba(212, 202, 202, 0.616);
+  font-style: oblique;
+  height: 100px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  font-size: 20px;
+}
+.content {
+  background-color: rgb(255, 255, 255);
+}
+footer {
+  margin-top: 20px;
+  direction: rtl;
+  text-align: center;
+  background-color: gainsboro;
+}
+h3 {
+  color: blue;
+}
+form {
+  line-height: 1.75;
+}
+button {
+  font-size: 22px;
+  padding: 20px;
+  cursor: pointer;
+  background-color: rgb(3, 65, 3);
+  color: white;
+  border: none;
+}
+button:hover {
+  background-color: white;
+  color: rgb(3, 65, 3);
+}

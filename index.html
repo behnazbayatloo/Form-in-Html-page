@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>ثبت نام</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">فرم ثبت نام</div>
+      <div class="content">
+        <article>
+          <h3>ثبت نام</h3>
+
+          <form action="/action_page.php" method="post">
+            <label for="fname"> نام و نام خانوادگی:</label><br />
+            <input
+              type="text"
+              id="fname"
+              name="fname"
+              value="بهناز بیاتلو"
+            /><br />
+            <label for="lname">ایمیل:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              value="bayatloo.behnaz@gmail.com"
+            /><br />
+
+            <label>رمز عبور:</label><br />
+            <input
+              type="password"
+              name="password"
+              id="password"
+              value="*********"
+            /><br />
+            <label>تایید رمز عبور:</label><br />
+            <input
+              type="password"
+              name="verifypassword"
+              id="verifypassword"
+              value="*********"
+            /><br />
+            <label>شماره تماس:</label><br />
+            <input
+              type="text"
+              id="phonenumber"
+              name="phonenumber"
+              value="09121234567"
+            /><br />
+            <label> جنسیت:</label><br />
+            <input type="radio" name="gender" value="male" /> مرد
+            <input type="radio" name="gender" value="female" /> زن<br />
+            <label for="city">انتخاب شهر:</label>
+            <select id="city" name="city">
+              <option value="" disabled selected>
+                لطفاً یک شهر انتخاب کنید
+              </option>
+              <option value="tehran">تهران</option>
+              <option value="mashhad">مشهد</option>
+              <option value="isfahan">اصفهان</option>
+              <option value="tabriz">تبریز</option>
+              <option value="shiraz">شیراز</option>
+              <option value="shiraz">ارومیه</option>
+              <option value="shiraz">رشت</option>
+              <option value="shiraz">بوشهر</option>
+              <option value="shiraz">بندرعباس</option>
+              <option value="shiraz">کرمانشاه</option>
+            </select>
+            <br />
+            <label>تاریخ تولد:</label>
+            <input type="date" name="birthdate" /><br />
+            <label>علاقه‌مندی‌ها:</label>
+            <input type="checkbox" name="interest" value="موسیقی" />موسیقی
+            <input type="checkbox" name="interest" value="ورزش" />ورزش <br />
+            <label> تصویر پروفایل:</label>
+            <input type="file" name="picture" value="انتخاب تصویر" /><br />
+            <label for="message"> توضیحات اضافی:</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              cols="40"
+              placeholder="متن خود را وارد کنید..."
+            ></textarea>
+            <br />
+            <br />
+            <button type="submit"">ارسال</button>
+          </form>
+        </article>
+      </div>
+      <br />
+
+      <footer>Behnaz&copy;2025</footer>
+    </div>
+  </body>
+</html>
