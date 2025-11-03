@@ -1,4 +1,4 @@
-@font-face {
+/* @font-face {
   font-family: "Vazirmatn";
   src: url("vazirmatn-master/vazirmatn-master/fonts/webfonts/Vazirmatn[wght].woff2")
       format("woff2 supports variations"),
@@ -7,11 +7,11 @@
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
-}
+} */
 body {
   direction: rtl;
   text-align: right;
-  font-family: "Vazirmatn", sans-serif;
+  font-family: sans-serif;
   position: relative;
 }
 .container {
